@@ -1,0 +1,13 @@
+[project]
+name = "tryout"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.1",
+    "fastmcp>=3.1.1",
+    "httpx>=0.28.1",
+    "mcp>=1.26.0",
+    "uvicorn>=0.41.0",
+]
